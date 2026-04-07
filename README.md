@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi 👋, I'm Vaishnavi Kamble
 
-<!--
-**Vaishnavikamble1012/Vaishnavikamble1012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MBA (Business Analytics) Student  
+💡 Aspiring Business Analyst | Data Analyst
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 Skills
+- Python | SQL | Power BI | Tableau | Excel  
+- Data Analysis & Visualization    
+
+---
+
+## 📊 Projects
+- 📌 Sentiment Analysis for Business Insights  
+- 📌 Technology adoption and digital transformation in businesses  
+  
+---
+
+## 🚀 Tools & Technologies
+Power BI | Tableau | VS Code | Visual Studio  
+
+---
+
+## 📫 Contact Me
+📧 vaishnavikamble1012@gmail.com  
+
+---
+
+## 📊 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vaishnavikamble1012&show_icons=true)
